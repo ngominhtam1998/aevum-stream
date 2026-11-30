@@ -6,6 +6,19 @@ Built for **DoraHacks — QDay Aevum Builder Challenge #1** combining **Track 2 
 
 ---
 
+## Live Deployment on QDay Aevum Testnet (`Chain ID 44005`, Block `#4482887`)
+
+- **Live Web App:** https://ngominhtam1998.github.io/aevum-stream/
+- **`PayeeVerificationRegistry` (Track 4 CoP):** [`0xCa01Cd1D56C5157Bd1158531514aEC3170C87dAF`](https://explorer-test.qday.info/address/0xCa01Cd1D56C5157Bd1158531514aEC3170C87dAF) ([Deploy TX](https://explorer-test.qday.info/tx/0x6649e190a7e8eb757ca3b8315c814da190c8f461107ffa0c6c875bc76e2edb83))
+- **`AevumStreamVault` (Track 2 Payroll & Vesting):** [`0x7426399bF8D085164488bb25982845D3d6B48b8F`](https://explorer-test.qday.info/address/0x7426399bF8D085164488bb25982845D3d6B48b8F) ([Deploy TX](https://explorer-test.qday.info/tx/0x6d2ec9b7513422cef00e2dfd1c9a3e6701037816cd39ab196d57229b65799223))
+- **Wired Official Contracts:** `tUSD8` [`0x456569838f1d43009A91ebA4263147Afd7233483`](https://explorer-test.qday.info/address/0x456569838f1d43009A91ebA4263147Afd7233483) · ERC-8004 Identity Registry [`0x4Aa5cb072f836ed0Bc7fb69E2861F13862B7Ba6b`](https://explorer-test.qday.info/address/0x4Aa5cb072f836ed0Bc7fb69E2861F13862B7Ba6b)
+- **Live On-Chain Proof Transactions (5/5 Confirmed on `explorer-test.qday.info`):**
+  1. Mint Live Official **ERC-8004 Identity Agent `#12`**: [`0x8e17b1...d3ee33`](https://explorer-test.qday.info/tx/0x8e17b10c7d515258d706ed13d4e59495eede07252032b8acb283951b3ad3ee33)
+  2. Live CoP + ERC-8004 Binding (`aevumstream.treasury` → Agent `#12`, `verifyPayee() == (true, EXACT_MATCH, 12)`): [`0xa51b07...8393fef`](https://explorer-test.qday.info/tx/0xa51b07accf7b0578c01c672d1f2ffb1141f4965dbaa7e64679a50d8f88393fef)
+  3. Live Vault `setSpendCap(10,000 tUSD8)`: [`0x6ef180...39926c`](https://explorer-test.qday.info/tx/0x6ef180209d159a8a5d5b478957bebc0820df17eeafdf176a70981d83cb39926c)
+
+---
+
 ## Problem Statement
 
 Corporate stablecoin payroll suffers from two critical failure modes that prevent real-world adoption:

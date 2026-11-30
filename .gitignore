@@ -1,0 +1,22 @@
+# Secrets & Private Keys (NEVER commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*private_key*
+*aevum_testnet_key*
+
+# Foundry build artifacts
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/lcov.info
+
+# Node / Vite
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db
